@@ -185,118 +185,38 @@
                 <p class="text-sm text-gul-200/70">Çerçevelere tıklayıp kendi fotoğraflarımızı ekleyebilirsin</p>
             </div>
 
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
-                <!-- Fotoğraf 1 -->
-                <div class="glass-card rounded-3xl p-2.5 sm:p-3 transition-transform duration-300 hover:-translate-y-1">
-                    <div class="photo-slot relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-dashed border-gul-300/35 bg-gradient-to-b from-bordo-800/80 to-bordo-950/90 cursor-pointer group" data-slot="foto-1">
-                        <input type="file" accept="image/*" class="hidden photo-input" aria-label="Fotoğraf 1 seç">
-                        <img class="photo-preview hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
-                        <div class="photo-placeholder absolute inset-0 flex items-center justify-center text-gul-200/60 group-hover:text-gul-200 transition-colors">
-                            <div class="w-11 h-11 rounded-full bg-gul-300/10 border border-gul-300/25 flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                                </svg>
-                            </div>
-                        </div>
-                        <button type="button" class="photo-change-btn hidden absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-bordo-950/75 backdrop-blur-md border border-gul-300/30 text-[11px] text-krem hover:bg-bordo-800 transition-colors cursor-pointer">
-                            Değiştir
-                        </button>
+           <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
+                <div class="glass-card rounded-3xl p-2.5 sm:p-3">
+                    <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-gul-300/35">
+                        <img src="1.jpg.jpeg.jpeg" class="w-full h-full object-cover" alt="1">
                     </div>
                 </div>
-
-                <!-- Fotoğraf 2 -->
-                <div class="glass-card rounded-3xl p-2.5 sm:p-3 transition-transform duration-300 hover:-translate-y-1">
-                    <div class="photo-slot relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-dashed border-gul-300/35 bg-gradient-to-b from-bordo-800/80 to-bordo-950/90 cursor-pointer group" data-slot="foto-2">
-                        <input type="file" accept="image/*" class="hidden photo-input" aria-label="Fotoğraf 2 seç">
-                        <img class="photo-preview hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
-                        <div class="photo-placeholder absolute inset-0 flex items-center justify-center text-gul-200/60 group-hover:text-gul-200 transition-colors">
-                            <div class="w-11 h-11 rounded-full bg-gul-300/10 border border-gul-300/25 flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                                </svg>
-                            </div>
-                        </div>
-                        <button type="button" class="photo-change-btn hidden absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-bordo-950/75 backdrop-blur-md border border-gul-300/30 text-[11px] text-krem hover:bg-bordo-800 transition-colors cursor-pointer">
-                            Değiştir
-                        </button>
+                <div class="glass-card rounded-3xl p-2.5 sm:p-3">
+                    <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-gul-300/35">
+                        <img src="2.jpg.jpeg.jpeg" class="w-full h-full object-cover" alt="2">
                     </div>
                 </div>
-
-                <!-- Fotoğraf 3 -->
-                <div class="glass-card rounded-3xl p-2.5 sm:p-3 transition-transform duration-300 hover:-translate-y-1">
-                    <div class="photo-slot relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-dashed border-gul-300/35 bg-gradient-to-b from-bordo-800/80 to-bordo-950/90 cursor-pointer group" data-slot="foto-3">
-                        <input type="file" accept="image/*" class="hidden photo-input" aria-label="Fotoğraf 3 seç">
-                        <img class="photo-preview hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
-                        <div class="photo-placeholder absolute inset-0 flex items-center justify-center text-gul-200/60 group-hover:text-gul-200 transition-colors">
-                            <div class="w-11 h-11 rounded-full bg-gul-300/10 border border-gul-300/25 flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                                </svg>
-                            </div>
-                        </div>
-                        <button type="button" class="photo-change-btn hidden absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-bordo-950/75 backdrop-blur-md border border-gul-300/30 text-[11px] text-krem hover:bg-bordo-800 transition-colors cursor-pointer">
-                            Değiştir
-                        </button>
+                <div class="glass-card rounded-3xl p-2.5 sm:p-3">
+                    <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-gul-300/35">
+                        <img src="3.jpg.jpeg.jpeg" class="w-full h-full object-cover" alt="3">
                     </div>
                 </div>
-
-                <!-- Fotoğraf 4 -->
-                <div class="glass-card rounded-3xl p-2.5 sm:p-3 transition-transform duration-300 hover:-translate-y-1">
-                    <div class="photo-slot relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-dashed border-gul-300/35 bg-gradient-to-b from-bordo-800/80 to-bordo-950/90 cursor-pointer group" data-slot="foto-4">
-                        <input type="file" accept="image/*" class="hidden photo-input" aria-label="Fotoğraf 4 seç">
-                        <img class="photo-preview hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
-                        <div class="photo-placeholder absolute inset-0 flex items-center justify-center text-gul-200/60 group-hover:text-gul-200 transition-colors">
-                            <div class="w-11 h-11 rounded-full bg-gul-300/10 border border-gul-300/25 flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                                </svg>
-                            </div>
-                        </div>
-                        <button type="button" class="photo-change-btn hidden absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-bordo-950/75 backdrop-blur-md border border-gul-300/30 text-[11px] text-krem hover:bg-bordo-800 transition-colors cursor-pointer">
-                            Değiştir
-                        </button>
+                <div class="glass-card rounded-3xl p-2.5 sm:p-3">
+                    <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-gul-300/35">
+                        <img src="4.jpg.jpeg.jpeg" class="w-full h-full object-cover" alt="4">
                     </div>
                 </div>
-
-                <!-- Fotoğraf 5 -->
-                <div class="glass-card rounded-3xl p-2.5 sm:p-3 transition-transform duration-300 hover:-translate-y-1">
-                    <div class="photo-slot relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-dashed border-gul-300/35 bg-gradient-to-b from-bordo-800/80 to-bordo-950/90 cursor-pointer group" data-slot="foto-5">
-                        <input type="file" accept="image/*" class="hidden photo-input" aria-label="Fotoğraf 5 seç">
-                        <img class="photo-preview hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
-                        <div class="photo-placeholder absolute inset-0 flex items-center justify-center text-gul-200/60 group-hover:text-gul-200 transition-colors">
-                            <div class="w-11 h-11 rounded-full bg-gul-300/10 border border-gul-300/25 flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                                </svg>
-                            </div>
-                        </div>
-                        <button type="button" class="photo-change-btn hidden absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-bordo-950/75 backdrop-blur-md border border-gul-300/30 text-[11px] text-krem hover:bg-bordo-800 transition-colors cursor-pointer">
-                            Değiştir
-                        </button>
+                <div class="glass-card rounded-3xl p-2.5 sm:p-3">
+                    <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-gul-300/35">
+                        <img src="5.jpg.jpeg.jpeg" class="w-full h-full object-cover" alt="5">
                     </div>
                 </div>
-
-                <!-- Fotoğraf 6 -->
-                <div class="glass-card rounded-3xl p-2.5 sm:p-3 transition-transform duration-300 hover:-translate-y-1">
-                    <div class="photo-slot relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-dashed border-gul-300/35 bg-gradient-to-b from-bordo-800/80 to-bordo-950/90 cursor-pointer group" data-slot="foto-6">
-                        <input type="file" accept="image/*" class="hidden photo-input" aria-label="Fotoğraf 6 seç">
-                        <img class="photo-preview hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
-                        <div class="photo-placeholder absolute inset-0 flex items-center justify-center text-gul-200/60 group-hover:text-gul-200 transition-colors">
-                            <div class="w-11 h-11 rounded-full bg-gul-300/10 border border-gul-300/25 flex items-center justify-center">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                                </svg>
-                            </div>
-                        </div>
-                        <button type="button" class="photo-change-btn hidden absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-bordo-950/75 backdrop-blur-md border border-gul-300/30 text-[11px] text-krem hover:bg-bordo-800 transition-colors cursor-pointer">
-                            Değiştir
-                        </button>
+                <div class="glass-card rounded-3xl p-2.5 sm:p-3">
+                    <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden border border-gul-300/35">
+                        <img src="6.jpg.jpeg.jpeg" class="w-full h-full object-cover" alt="6">
                     </div>
                 </div>
             </div>
-
-            <!-- Fotoğraf depolama bilgisi için ufak durum mesajı -->
-            <p id="storage-feedback" class="hidden text-center text-xs text-gul-200/80"></p>
         </section>
 
         <!-- 4. SANA BİR NOTUM VAR (TEK ÖZEL NOT) -->
